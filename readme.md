@@ -2,7 +2,7 @@
 
 A frontend recreation of Spotify's classic 2021 desktop interface, built using **HTML, CSS and JavaScript**.
 
-This project is a learning-based web development project focused on recreating Spotify's dark-themed interface and implementing interactive music player functionality.
+This project focuses on recreating Spotify's dark-themed interface and implementing interactive music player functionality.
 
 ## ✨ Features
 
@@ -25,7 +25,7 @@ This project is a learning-based web development project focused on recreating S
 ## 📂 Project Structure
 
 ```text
-Spotify_clone/
+Spotify-clone/
 │
 ├── index.html
 ├── style.css
@@ -40,18 +40,18 @@ Spotify_clone/
 
 ## 🚀 Live Demo
 
-[View Spotify Clone](https://fahimakaz2-afk.github.io/Spotify_clone/)
+[**View Spotify Clone**](https://fahimakaz2-afk.github.io/Spotify-clone/)
 
 ## 💻 Run Locally
 
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/fahimakaz2-afk/Spotify_clone.git
+git clone https://github.com/fahimakaz2-afk/Spotify-clone.git
 ```
 
 2. Open the project folder.
-3. Open `index.html` in your browser, or use VS Code Live Server.
+3. Open `index.html` in your browser or use VS Code Live Server.
 4. Add your own permitted audio files to the `songs` folder to test music playback.
 
 ## 📚 What I Learned
