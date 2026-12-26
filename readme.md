@@ -8,7 +8,7 @@ This project focuses on recreating Spotify's dark-themed interface and implement
 
 - 🎨 Spotify-inspired dark user interface
 - 🎧 Playlist and album cards
-- ▶️ Play and pause music
+- ▶️ Play and pause controls
 - ⏭️ Next and previous track controls
 - 🔀 Shuffle and repeat controls
 - 📊 Music progress bar
@@ -30,12 +30,7 @@ Spotify-clone/
 ├── index.html
 ├── style.css
 ├── utility.css
-├── script.js
-│
-└── songs/
-    ├── song1.mp3
-    ├── song2.mp3
-    └── ...
+└── script.js
 ```
 
 ## 🚀 Live Demo
@@ -52,24 +47,23 @@ git clone https://github.com/fahimakaz2-afk/Spotify-clone.git
 
 2. Open the project folder.
 3. Open `index.html` in your browser or use VS Code Live Server.
-4. Add your own permitted audio files to the `songs` folder to test music playback.
 
 ## 📚 What I Learned
 
 - Structuring webpages using HTML
 - Styling layouts using CSS and Flexbox
 - DOM manipulation with JavaScript
-- Handling audio playback using JavaScript
-- Implementing interactive UI controls
+- Working with JavaScript audio controls
+- Implementing interactive UI elements
 - Deploying a static website using GitHub Pages
 
 ## 🔮 Future Improvements
 
+- Add audio playback with music files
 - Improve mobile responsiveness
 - Add more playlists and songs
 - Implement persistent liked songs
 - Improve playlist management
-- Enhance music player animations
 
 ---
 
