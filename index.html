@@ -1,106 +1,331 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spotify - Web Player: Music for everyone</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Spotify Web Player</title>
+
     <link rel="stylesheet" href="utility.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="container flex bg-black">
-        <div class="left ">
 
-            <div class="home bg-grey p-1 rounded m-1 ">
-                <div class="logo"><img class="invert" src="logo.svg" alt="logo">Spotify</div>
-                <ul>
-                    <li><img class="invert" src="home.svg" alt="home">Home</li>
-                    <li><img class="invert" src="search.svg" alt="search">Search</li>
+    <div class="app">
 
-                </ul>
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
 
+            <div class="brand">
+                <span class="brand-icon">◉</span>
+                <span>Spotify</span>
             </div>
 
-            <div class="library bg-grey rounded p-1 m-1">
-                <div class="heading">
-                    <img src="playlist.svg" alt="">
-                    <h2>
-                        Your Library
-                    </h2>
+            <nav class="main-nav">
+                <button class="nav-link active" data-view="home">
+                    <span>⌂</span> Home
+                </button>
+
+                <button class="nav-link" data-view="search">
+                    <span>⌕</span> Search
+                </button>
+
+                <button class="nav-link" data-view="library">
+                    <span>▤</span> Your Library
+                </button>
+            </nav>
+
+            <div class="sidebar-actions">
+                <button id="create-playlist">
+                    <span class="action-icon">＋</span>
+                    Create Playlist
+                </button>
+
+                <button id="liked-button">
+                    <span class="liked-icon">♥</span>
+                    Liked Songs
+                </button>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <div class="sidebar-playlists">
+                <p>Your playlists</p>
+                <a href="#playlists">My Playlist #1</a>
+                <a href="#playlists">Daily Mix</a>
+                <a href="#playlists">Chill Music</a>
+                <a href="#playlists">Favourite Songs</a>
+            </div>
+
+            <div class="sidebar-footer">
+                <a href="https://www.spotify.com/legal/">Legal</a>
+                <a href="https://www.spotify.com/privacy/">Privacy</a>
+                <a href="https://www.spotify.com/accessibility/">Accessibility</a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP HEADER -->
+            <header class="topbar">
+
+                <div class="history-buttons">
+                    <button aria-label="Go back">‹</button>
+                    <button aria-label="Go forward">›</button>
                 </div>
-                <div class="footer">
-                    <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
-                    <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
-                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a>
+
+                <div class="search-box" id="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="What do you want to play?"
+                    >
+                </div>
+
+                <div class="account-buttons">
+                    <button class="premium-btn">Explore Premium</button>
+                    <button class="install-btn">Install App</button>
+                    <button class="profile-btn">F</button>
+                </div>
+
+            </header>
+
+
+            <!-- HOME CONTENT -->
+            <section class="content-section">
+
+                <h1>Good afternoon</h1>
+
+                <!-- QUICK PLAY CARDS -->
+                <div class="quick-grid">
+
+                    <div class="quick-card" data-playlist="0">
+                        <div class="mini-cover cover-purple">♫</div>
+                        <span>Happy Hits!</span>
+                        <button class="quick-play" aria-label="Play Happy Hits">▶</button>
                     </div>
-                    <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
-                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a></div>
-                    <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+
+                    <div class="quick-card" data-playlist="1">
+                        <div class="mini-cover cover-blue">☁</div>
+                        <span>Chill Hits</span>
+                        <button class="quick-play" aria-label="Play Chill Hits">▶</button>
+                    </div>
+
+                    <div class="quick-card" data-playlist="2">
+                        <div class="mini-cover cover-orange">♫</div>
+                        <span>Pop Mix</span>
+                        <button class="quick-play" aria-label="Play Pop Mix">▶</button>
+                    </div>
+
+                    <div class="quick-card" data-playlist="3">
+                        <div class="mini-cover cover-green">♪</div>
+                        <span>Workout Mix</span>
+                        <button class="quick-play" aria-label="Play Workout Mix">▶</button>
+                    </div>
+
+                    <div class="quick-card" data-playlist="4">
+                        <div class="mini-cover cover-pink">♥</div>
+                        <span>Love Songs</span>
+                        <button class="quick-play" aria-label="Play Love Songs">▶</button>
+                    </div>
+
+                    <div class="quick-card" data-playlist="5">
+                        <div class="mini-cover cover-yellow">♫</div>
+                        <span>Daily Mix</span>
+                        <button class="quick-play" aria-label="Play Daily Mix">▶</button>
+                    </div>
+
                 </div>
-            </div>
-        </div>
 
 
-        <div class="right bg-grey rounded ">
-
-            <div class="header">
-                <div class="nav">
-                    <svg xmlns="http://w3.org" viewBox="0 0 24 24" width="24" height="24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
-                        <polyline points="15 18 9 12 15 6" />
-                    </svg>
-
-                    <svg xmlns="http://w3.org" viewBox="0 0 24 24" width="24" height="24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
-                        <polyline points="9 6 15 12 9 18" />
-                    </svg>
-
-
+                <!-- MADE FOR YOU -->
+                <div class="section-heading">
+                    <h2>Made For You</h2>
+                    <a href="#made-for-you">Show all</a>
                 </div>
-                <div class="buttons">
-                    <button class="signupbtn">Sign Up</button>
-                    <button class="loginbtn">Log in</button>
-                </div>
-            </div>
 
-            <div class="spotifyplaylists">
-                <h1>Spotify Playlists</h1>
-                <div class="cardContainer">
-                    <div class="card ">
-                        <div class="play"><svg xmlns="http://w3.org" viewBox="0 0 64 64" width="64" height="64">
-  <!-- Spotify Green Circle Background -->
-  <circle cx="32" cy="32" r="32" fill="#1DB954"/>
-  <!-- Hardcoded Black Play Triangle (Guaranteed to work everywhere) -->
-  <polygon points="27,22 42,32 27,42" fill="#000000" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
-</svg>
+                <div class="card-grid" id="made-for-you">
 
-
+                    <article class="music-card" data-playlist="0">
+                        <div class="album-art cover-purple">
+                            <span>HAPPY</span>
+                            <span>HITS</span>
+                            <button class="card-play" aria-label="Play Happy Hits">▶</button>
                         </div>
-                        <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a34d5988faa9cfb922e5cbdc"
-                            alt="">
-                        <h2> Happy Hits!</h2>
-                        <p>Hits to boost your mood and fill you with happiness!</p>
-                    </div>
+                        <h3>Happy Hits!</h3>
+                        <p>Hits to boost your mood and fill you with happiness.</p>
+                    </article>
 
-                    <div class="card ">
-                        <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a34d5988faa9cfb922e5cbdc"
-                            alt="">
-                        <h2> Happy Hits!</h2>
-                        <p>Hits to boost your mood and fill you with happiness!</p>
-                    </div>
+                    <article class="music-card" data-playlist="1">
+                        <div class="album-art cover-blue">
+                            <span>CHILL</span>
+                            <span>VIBES</span>
+                            <button class="card-play" aria-label="Play Chill Hits">▶</button>
+                        </div>
+                        <h3>Chill Hits</h3>
+                        <p>Relax and enjoy your favourite chill tracks.</p>
+                    </article>
+
+                    <article class="music-card" data-playlist="2">
+                        <div class="album-art cover-orange">
+                            <span>POP</span>
+                            <span>MIX</span>
+                            <button class="card-play" aria-label="Play Pop Mix">▶</button>
+                        </div>
+                        <h3>Pop Mix</h3>
+                        <p>Popular music for every mood.</p>
+                    </article>
+
+                    <article class="music-card" data-playlist="3">
+                        <div class="album-art cover-green">
+                            <span>WORK</span>
+                            <span>OUT</span>
+                            <button class="card-play" aria-label="Play Workout Mix">▶</button>
+                        </div>
+                        <h3>Workout Mix</h3>
+                        <p>Music to keep you motivated.</p>
+                    </article>
+
+                    <article class="music-card" data-playlist="4">
+                        <div class="album-art cover-pink">
+                            <span>LOVE</span>
+                            <span>SONGS</span>
+                            <button class="card-play" aria-label="Play Love Songs">▶</button>
+                        </div>
+                        <h3>Love Songs</h3>
+                        <p>Songs to listen to and unwind.</p>
+                    </article>
+
+                    <article class="music-card" data-playlist="5">
+                        <div class="album-art cover-yellow">
+                            <span>DAILY</span>
+                            <span>MIX</span>
+                            <button class="card-play" aria-label="Play Daily Mix">▶</button>
+                        </div>
+                        <h3>Daily Mix</h3>
+                        <p>A mix of music picked for your day.</p>
+                    </article>
+
                 </div>
+
+
+                <!-- RECENTLY PLAYED -->
+                <div class="section-heading">
+                    <h2>Recently Played</h2>
+                    <a href="#recent">Show all</a>
+                </div>
+
+                <div class="card-grid" id="recent">
+
+                    <article class="music-card" data-playlist="2">
+                        <div class="album-art cover-orange">
+                            <span>POP</span>
+                            <span>NOW</span>
+                            <button class="card-play" aria-label="Play Pop Mix">▶</button>
+                        </div>
+                        <h3>Pop Mix</h3>
+                        <p>Your recent pop favourites.</p>
+                    </article>
+
+                    <article class="music-card" data-playlist="1">
+                        <div class="album-art cover-blue">
+                            <span>CHILL</span>
+                            <span>OUT</span>
+                            <button class="card-play" aria-label="Play Chill Hits">▶</button>
+                        </div>
+                        <h3>Chill Hits</h3>
+                        <p>Take a break and relax.</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- BOTTOM MUSIC PLAYER -->
+    <footer class="player">
+
+        <!-- CURRENT SONG -->
+        <div class="now-playing">
+
+            <div class="player-cover cover-purple" id="player-cover">♫</div>
+
+            <div class="song-details">
+                <h4 id="song-name">Choose a song</h4>
+                <p id="song-artist">Artist</p>
             </div>
+
+            <button id="like-song" class="like-song" aria-label="Like song">♡</button>
+
         </div>
 
-    </div>
 
-    <div>
-        
-    </div>
+        <!-- PLAYER CONTROLS -->
+        <div class="player-center">
+
+            <div class="control-buttons">
+
+                <button id="shuffle" title="Shuffle">⤨</button>
+                <button id="previous" title="Previous">|◀</button>
+
+                <button id="play-pause" class="play-pause" title="Play">
+                    ▶
+                </button>
+
+                <button id="next" title="Next">▶|</button>
+                <button id="repeat" title="Repeat">↻</button>
+
+            </div>
+
+            <div class="progress-container">
+
+                <span id="current-time">0:00</span>
+
+                <input
+                    type="range"
+                    id="progress"
+                    min="0"
+                    max="100"
+                    value="0"
+                >
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- VOLUME -->
+        <div class="player-extra">
+
+            <span>🔊</span>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.7"
+            >
+
+        </div>
+
+    </footer>
+
 
     <script src="script.js"></script>
-</body>
 
+</body>
 </html>
